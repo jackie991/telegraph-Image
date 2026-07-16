@@ -43,12 +43,12 @@ export default auth(async (req) => {
                 );
             }
             else {
-                return
+                return Response.next()
             }
         }
 
         else {
-            return
+            return Response.next()
 
         }
     }
